@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Brass Band</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+</head>
+<body>
+
+   <header class="navbar">
+
+    <!-- LOGO -->
+    <div class="logo-container">
+        <div class="logo-circle">
+            <img src="pic 2.jpg">
+        </div>
+        <div class="logo-text">
+            <h3>ST. EDWARD'S</h3>
+            <span>Preimer</span>
+             <span>Brass Band</span>
+        </div>
+    </div>
+
+    <!-- NAV LINKS -->
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="players.html">Members</a>
+        <a href="executives.html">Executive</a>
+        <a href="activities.html">Activities</a>
+        <a href="store.html"class="active">Store</a>
+        <a href="join.html">Join</a>
+    </nav>
+
+    <!-- BUTTON -->
+    <a href="contact.html" class="book-btn">Book Now</a>
+
+    <!-- HAMBURGER -->
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+</header>
+<br>
+<br>
+<br>
+<br>
+
+<!-- HEADER -->
+<section class="store-header">
+    <h1>Band <span>Store</span></h1>
+    <p>Official merchandise for St. Edwards Brass Band</p>
+</section>
+
+<!-- CART ICON -->
+<div class="cart-icon" onclick="toggleCart()">
+    🛒 <span id="cart-count">0</span>
+</div>
+
+<!-- FILTER -->
+<div class="store-filter">
+    <button onclick="filterProducts('all')">All</button>
+    <button onclick="filterProducts('apparel')">Apparel</button>
+    <button onclick="filterProducts('accessories')">Accessories</button>
+</div>
+
+<!-- PRODUCTS -->
+<div class="store-products">
+
+    <div class="product-card" data-category="apparel">
+        <img src="drums.jpg">
+        <h3 class="name">Band T-Shirt</h3>
+        <p>$<span class="price">35</span></p>
+        <button class="add-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-category="apparel">
+        <img src="drums.jpg">
+        <h3 class="name">Band Hoodie</h3>
+        <p>$<span class="price">65</span></p>
+        <button class="add-cart">Add to Cart</button>
+    </div>
+
+    <div class="product-card" data-category="accessories">
+        <img src="drums.jpg">
+        <h3 class="name">Band Mug</h3>
+        <p>$<span class="price">15</span></p>
+        <button class="add-cart">Add to Cart</button>
+    </div>
+
+     <div class="product-card" data-category="apparel">
+        <img src="drums.jpg">
+        <h3 class="name">Band T-Shirt</h3>
+        <p>$<span class="price">35</span></p>
+        <button class="add-cart">Add to Cart</button>
+    </div>
+ <div class="product-card" data-category="apparel">
+        <img src="drums.jpg">
+        <h3 class="name">Band T-Shirt</h3>
+        <p>$<span class="price">35</span></p>
+        <button class="add-cart">Add to Cart</button>
+    </div>
+ <div class="product-card" data-category="apparel">
+        <img src="drums.jpg">
+        <h3 class="name">Band T-Shirt</h3>
+        <p>$<span class="price">35</span></p>
+        <button class="add-cart">Add to Cart</button>
+    </div>
+
+     <div class="product-card" data-category="apparel">
+        <img src="drums.jpg">
+        <h3 class="name">Band T-Shirt</h3>
+        <p>$<span class="price">35</span></p>
+        <button class="add-cart">Add to Cart</button>
+    </div>
+ <div class="product-card" data-category="apparel">
+        <img src="drums.jpg">
+        <h3 class="name">Band T-Shirt</h3>
+        <p>$<span class="price">35</span></p>
+        <button class="add-cart">Add to Cart</button>
+    </div>
+ <div class="product-card" data-category="apparel">
+        <img src="drums.jpg">
+        <h3 class="name">Band T-Shirt</h3>
+        <p>$<span class="price">35</span></p>
+        <button class="add-cart">Add to Cart</button>
+    </div>
+ <div class="product-card" data-category="apparel">
+        <img src="drums.jpg">
+        <h3 class="name">Band T-Shirt</h3>
+        <p>$<span class="price">35</span></p>
+        <button class="add-cart">Add to Cart</button>
+    </div>
+ <div class="product-card" data-category="apparel">
+        <img src="drums.jpg">
+        <h3 class="name">Band T-Shirt</h3>
+        <p>$<span class="price">35</span></p>
+        <button class="add-cart">Add to Cart</button>
+    </div>
+ <div class="product-card" data-category="apparel">
+        <img src="drums.jpg">
+        <h3 class="name">Band T-Shirt</h3>
+        <p>$<span class="price">35</span></p>
+        <button class="add-cart">Add to Cart</button>
+    </div>
+
+
+
+</div>
+
+<!-- CART BOX -->
+<div class="cart-box" id="cartBox">
+    <h3>Your Cart</h3>
+    <ul id="cart-items"></ul>
+    <h4>Total: $<span id="total">0</span></h4>
+    <button onclick="goCheckout()">Checkout</button>
+</div>
+
+<script src="script.js"></script>
+
+<!-- FOOTER --> 
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- LEFT -->
+        <div class="footer-col">
+            <h3>🎵 St. Edwards</h3>
+            <p>
+                Bringing the joy of brass music to our community since 1965.
+                Excellence in every note.
+            </p>
+
+            <div class="socials">
+                <a href="#">f</a>
+                <a href="#">📸</a>
+                <a href="#">▶</a>
+            </div>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="store.html">Store</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="players.html">Players</a></li>
+                <li><a href="executives.html">Executives</a></li>
+            </ul>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <p>✉ info@stedwardsbrassband.com</p>
+            <p>📞 +232 00 567901</p>
+            <p>📍 St. Edwards Church Hall</p>
+        </div>
+
+        <!-- REHEARSALS -->
+        <div class="footer-col">
+            <h4>Rehearsals</h4>
+            <p>Every Saturday</p>
+            <p>3:00 PM - 6:00 PM</p>
+            <p>St. Edwards Church Hall</p>
+
+            <a href="join.html" class="join-btn">Join Now</a>
+        </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+    <div class="footer-bottom">
+        <p>© 2026 St. Edwards Brass Band. All rights reserved.</p>
+    </div>
+
+</footer>
+
+
+
+
+
+
+</body>
+</html>

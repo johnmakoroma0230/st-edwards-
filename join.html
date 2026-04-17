@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Brass Band</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+</head>
+<body>
+
+   <header class="navbar">
+
+    <!-- LOGO -->
+    <div class="logo-container">
+        <div class="logo-circle">
+            <img src="pic 2.jpg">
+        </div>
+        <div class="logo-text">
+            <h3>ST. EDWARD'S</h3>
+            <span>Preimer</span>
+             <span>Brass Band</span>
+        </div>
+    </div>
+
+    <!-- NAV LINKS -->
+    <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="players.html">Members</a>
+        <a href="executives.html">Executive</a>
+        <a href="activities.html">Activities</a>
+        <a href="store.html">Store</a>
+        <a href="join.html"class="active">Join</a>
+    </nav>
+
+    <!-- BUTTON -->
+    <a href="contact.html" class="book-btn">Book Now</a>
+
+    <!-- HAMBURGER -->
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+</header>
+<br>
+<br>
+<br>
+<br>
+
+<!-- JOIN HEADER -->
+<section class="join-header">
+    <h1>Join <span>Our Band</span></h1>
+    <p>Whether you're a beginner or experienced musician, we'd love to welcome you to the St. Edwards family.</p>
+</section>
+
+<section class="join-section">
+
+    <h2>How are you joining? <span>*</span></h2>
+
+    <!-- OPTION CARDS -->
+    <div class="join-options">
+
+        <div class="join-card active" data-type="new">
+            <div class="icon">🎵</div>
+            <h3>New Member</h3>
+            <p>Starting fresh</p>
+        </div>
+
+        <div class="join-card" data-type="transfer">
+            <div class="icon">🎵</div>
+            <h3>Transfer</h3>
+            <p>From another band</p>
+        </div>
+
+    </div>
+
+    <!-- NOTICE -->
+    <div id="notice-box" class="notice">
+        Welcome! As a new member, you will receive training and guidance.
+    </div>
+
+    <!-- FORM -->
+    <form class="join-form">
+
+        <div class="form-row">
+            <div class="input-group">
+                <label>Full Name *</label>
+                <input type="text" placeholder="Your full name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Email *</label>
+                <input type="email" placeholder="your@email.com" required>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="input-group">
+                <label>Phone Number *</label>
+                <input type="text" placeholder="+232 XX XXX XXXX" required>
+            </div>
+
+            <div class="input-group">
+                <label>Date of Birth</label>
+                <input type="date">
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label>Preferred Instrument *</label>
+            <select required>
+                <option>Select an instrument</option>
+                <option>Cornet</option>
+                <option>Trombone</option>
+                <option>Euphonium</option>
+                <option>Bass</option>
+                <option>Percussion</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>Years of Experience</label>
+            <select>
+                <option>Select experience level</option>
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <label>Additional Information</label>
+            <textarea placeholder="Anything else you'd like us to know?"></textarea>
+        </div>
+
+        <button class="submit-btn">SUBMIT APPLICATION</button>
+
+    </form>
+
+</section>
+
+<script src="join.js"></script>
+
+
+<!-- FOOTER --> 
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- LEFT -->
+        <div class="footer-col">
+            <h3>🎵 St. Edwards</h3>
+            <p>
+                Bringing the joy of brass music to our community since 1965.
+                Excellence in every note.
+            </p>
+
+            <div class="socials">
+                <a href="#">f</a>
+                <a href="#">📸</a>
+                <a href="#">▶</a>
+            </div>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="store.html">Store</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="players.html">Players</a></li>
+                <li><a href="executives.html">Executives</a></li>
+            </ul>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <p>✉ info@stedwardsbrassband.com</p>
+            <p>📞 +232 00 567901</p>
+            <p>📍 St. Edwards Church Hall</p>
+        </div>
+
+        <!-- REHEARSALS -->
+        <div class="footer-col">
+            <h4>Rehearsals</h4>
+            <p>Every Saturday</p>
+            <p>3:00 PM - 6:00 PM</p>
+            <p>St. Edwards Church Hall</p>
+
+            <a href="join.html" class="join-btn">Join Now</a>
+        </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+    <div class="footer-bottom">
+        <p>© 2026 St. Edwards Brass Band. All rights reserved.</p>
+    </div>
+
+</footer>
+
+
+
+
+
+
+</body>
+</html>
